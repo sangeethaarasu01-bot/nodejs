@@ -16,6 +16,8 @@ exports.addUsers = (req, res) => {
         return res.json({error: 'All fields are required'});
     }
 
+    //Validation for email and phone number
+
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if(!emailRegex.test(email)){
         return res.json({ error: 'Invalid email format'});
